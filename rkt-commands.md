@@ -1,6 +1,8 @@
 * rkt enter
 
-* sudo rkt run \
+* run rkt nginx
+
+sudo rkt run \
 --insecure-skip-verify \
 https://github.com/sbatschelet/SpaceCamp/blob/dev/aci/hexfusion-jessie-nginx-latest.aci?raw=true \
 --volume volume-var-log-nginx,kind=host,source=/var/log/nginx \
