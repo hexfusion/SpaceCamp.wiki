@@ -1,0 +1,1 @@
+* read etcd valued in systemd unit file: http://stackoverflow.com/questions/25396167/how-do-i-get-etcd-values-into-my-systemd-service-on-coreos
