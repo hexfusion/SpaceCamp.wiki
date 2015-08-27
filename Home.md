@@ -7,3 +7,4 @@ https://github.com/justinsb/packages2aci
 * systemd-nspawn https://www.flockport.com/a-quick-look-at-systemd-nspawn-containers/
 * usb bootable coreos worker http://eng.grandrounds.com/blog/2015/02/23/running-local-coreos-workers/
 * module concept to rewrite for rkt https://metacpan.org/pod/distribution/Eixo-Docker/README.pod
+* running etcd on linux. http://blog.scottlowe.org/2015/04/15/running-etcd-20-cluster/
