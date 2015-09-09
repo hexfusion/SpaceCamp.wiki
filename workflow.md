@@ -1,3 +1,2 @@
-* create/tokenize Dockerfile
-* docker2aci
-* rkt run aci
+1) **etcd clusters**: The first step in the process will be setting up the etcd cluster.  To do this we need to define a few specs to allow the cluster to talk to each other.  To do this using CoreOS this is no problem using the cloud-config but as many developers may not want to deploy CoreOs we will allow etcd instances to be any OS.  For this example we will use Debian Jessie.
+* with the os extracted to rootfs folder we will tokenize a few files then build the aci file with these details baked in.
