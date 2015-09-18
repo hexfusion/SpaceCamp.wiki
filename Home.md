@@ -8,3 +8,4 @@ https://github.com/justinsb/packages2aci
 * usb bootable coreos worker http://eng.grandrounds.com/blog/2015/02/23/running-local-coreos-workers/
 * module concept to rewrite for rkt https://metacpan.org/pod/distribution/Eixo-Docker/README.pod
 * running etcd on linux. http://blog.scottlowe.org/2015/04/15/running-etcd-20-cluster/
+* deis open source paas: http://docs.deis.io/en/latest/
