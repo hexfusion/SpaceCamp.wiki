@@ -14,3 +14,5 @@ env ETCD_LISTEN_CLIENT_URLS="http://192.168.101.101:2379"
 env ETCD_ADVERTISE_CLIENT_URLS="http://192.168.101.101:2379"
 env ETCD_NAME="etcd-01"
 ```
+
+2) Fleet: Using the same concept as above we need to setup fleet.
