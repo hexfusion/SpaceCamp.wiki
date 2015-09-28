@@ -9,3 +9,4 @@ https://github.com/justinsb/packages2aci
 * module concept to rewrite for rkt https://metacpan.org/pod/distribution/Eixo-Docker/README.pod
 * running etcd on linux. http://blog.scottlowe.org/2015/04/15/running-etcd-20-cluster/
 * deis open source paas: http://docs.deis.io/en/latest/
+* build nspawn overlayfs https://github.com/LEW21/siren
