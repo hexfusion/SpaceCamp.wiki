@@ -1,9 +1,16 @@
-1.) define base image install location from config /var/lib/spacecamp/$image_name
-2.) install image ```debootstrap --arch=amd64 jessie $image_name```
+* define base image install location from config /var/lib/spacecamp/$image_name
+* install image ```debootstrap --arch=amd64 jessie $image_name```
 ```
+# inside base container
 apt-get install vim dbus
 systemctl enable systemd-networkd
 ln -sf /dev/null /lib/systemd/network/80-container-host0.network
+```
+
+```
+# set root password
+sudo systemd-nspawn -D /var/lib/spacecamp/$image_name
+#$ passwd
 ```
 
 # in overlay
