@@ -2,8 +2,11 @@
 * install image ```debootstrap --arch=amd64 jessie $image_name```
 ```
 # inside base container
-apt-get install vim dbus
+apt-get install vim dbus ssh openssh-server
 systemctl enable systemd-networkd
+systemctl enable ssh.service
+
+
 ln -sf /dev/null /lib/systemd/network/80-container-host0.network
 ```
 
