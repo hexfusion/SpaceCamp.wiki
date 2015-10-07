@@ -1,4 +1,5 @@
 ***Dependencies***
+
 SpaceCamp runs on bleeding edge software which might turn your shiny new laptop into a mobile septic tank.  Fair warning.
 
 Basic Requirements:
