@@ -1,12 +1,10 @@
 * define base image install location from config /var/lib/spacecamp/$image_name
-* install image ```debootstrap --arch=amd64 testing $image_name``` * we need testing for nss-mymachines 
-
+* install image ```debootstrap --arch=amd64 jessie $image_name```
 ```
 # inside base container
 apt-get install vim dbus ssh openssh-server systemd systemd-container
 systemctl enable systemd-networkd
 systemctl enable ssh.service
-
 
 ln -sf /dev/null /lib/systemd/network/80-container-host0.network
 ```
@@ -18,7 +16,7 @@ sudo systemd-nspawn -D /var/lib/spacecamp/$image_name
 ```
 
 # in overlay
-3.) install additional user
+* install additional user
 ``` 
 # define user data
 
