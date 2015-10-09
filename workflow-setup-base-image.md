@@ -1,8 +1,9 @@
 * define base image install location from config /var/lib/spacecamp/$image_name
-* install image ```debootstrap --arch=amd64 jessie $image_name```
+* install image ```debootstrap --arch=amd64 testing $image_name``` * we need testing for nss-mymachines 
+
 ```
 # inside base container
-apt-get install vim dbus ssh openssh-server
+apt-get install vim dbus ssh openssh-server systemd systemd-container
 systemctl enable systemd-networkd
 systemctl enable ssh.service
 
